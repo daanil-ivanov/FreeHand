@@ -6,6 +6,9 @@ All notable changes to Freehand are recorded here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- OpenAI Chat model discovery lists llama-server models and uses their configured context window.
+
 ## [0.1.2] - 2026-12-04
 
 ### Added
